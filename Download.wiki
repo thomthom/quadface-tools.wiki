@@ -1,0 +1,23 @@
+= Download =
+
+== Requirements ==
+
+* SketchUp 6 or newer
+* [[http://forums.sketchucation.com/viewtopic.php?f=323&t=30503|TT_Lib2 2.5.4 or newer]]
+
+== Latest Version ==
+
+[[https://bitbucket.org/thomthom/quadface-tools/downloads/QuadFaceTools%20-%20(0.3.0).zip|Version 0.3.0]]
+
+=== Footprint ===
+
+* {{Images/folder.png}} //<SketchUpDirectory>///Plugins/
+** {{Images/page_white_ruby.png}} tt_quadface.rb
+** {{Images/folder.png}} TT_QuadFaceTools
+*** {{Images/folder.png}} Icons
+*** {{Images/page_white_ruby.png}} core.rb
+*** {{Images/page_white_ruby.png}} edge_connect.rb
+*** {{Images/page_white_ruby.png}} entities.rb
+*** {{Images/page_white_ruby.png}} gl.rb
+*** {{Images/page_white_ruby.png}} mesh_converter.rb
+*** {{Images/page_white_ruby.png}} tools.rb
