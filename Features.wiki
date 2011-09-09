@@ -32,6 +32,46 @@ Selected a bordering ring around the selected entities.
 
 The native smoothing function in SketchUp will destroy triangulated quads. Use these functions to perform a smooth that preserves the integrity of the quads.
 
+== Connect Edges ==
+
+//Added in Version 0.3.0//
+
+Creates new edges between pairs of selected edges.
+
+**Ctrl+MouseMove** Adds edges to selection
+
+**Shift+MouseMove** Toggles edges to selection
+
+**Ctrl+Shift+MouseMove** Removes edges to selection
+
+**Parameters**
+* **Segments** controls the number of segments inserted between each pair.
+* **Pinch** controls the spacing between the segments. ( -100 to 100 ) Negative values space the segments closer while positive values space them wider apart.
+
+Click on an inputbox in the HUD (Heads Up Display) to control which parameter you can adjust by using the VCB.
+
+//Currently it is not possible to move the HUD//
+
+Apply by using the HUD, context menu or press Return to commit the current preview.
+
+{{Images/ConnectEdges.png}}
+
+== Insert Loops ==
+
+//Added in Version 0.3.0//
+
+Insert loops based on the rings from the selected edges.
+
+{{Images/InsertLoops.png}}
+
+== Remove Loops ==
+
+//Added in Version 0.3.0//
+
+Removes the loops which each selected edge is part of.
+
+{{Images/RemoveLoops.png}}
+
 == Triangulate Selected QuadFaces ==
 
 Ensures that all the selected quads are triangulated. Any native quads with soft bordering edges will result in edges that are not soft and instead hidden.
