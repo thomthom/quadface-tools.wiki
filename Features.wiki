@@ -1,0 +1,71 @@
+= Features =
+
+== Grow / Shrink Selection ==
+
+Extends of contracts the selection by the neighbouring entities in the selection.
+
+{{Images/GrowSelection.png|Grow Shrink Selection}}
+
+== Select Rings ==
+
+Select Rings. Use the Plus and Minus buttons to increment or decrement the selection in steps.
+
+{{Images/RingSelection.png|Select Rings}}
+
+== Select Loops ==
+
+Select Loops. Use the Plus and Minus buttons to increment or decrement the selection in steps.
+
+{{Images/LoopSelection.png|Select Loops}}
+
+== Select Region to Loop ==
+
+//Added in Version 0.2.0//
+
+Selected a bordering ring around the selected entities.
+
+{{Images/RegionToLoop.png|Region To Loop}}
+
+== Smooth / Unsmooth Quads ==
+
+//Added in Version 0.2.0//
+
+The native smoothing function in SketchUp will destroy triangulated quads. Use these functions to perform a smooth that preserves the integrity of the quads.
+
+== Triangulate Selected QuadFaces ==
+
+Ensures that all the selected quads are triangulated. Any native quads with soft bordering edges will result in edges that are not soft and instead hidden.
+
+{{Images/Triangulate.png|Triangulate}}
+
+== Remove Triangulation ==
+
+//Added in Version 0.2.0//
+
+Converts the selected planar quads into native quads with no triangulation.
+
+== Make Planar ==
+
+//Added in Version 0.2.0//
+
+Projects all the selected faces to a best fit plane based on the selected faces. Ensures connected quads are not broken.
+
+== Convert connected mesh to QuadFaces ==
+
+//Added in Version 0.2.0//
+
+Attempts to automatically convert the mesh into a set of quads. Select a native quad or two triangles making up a quad as the origin. //This operation may be slow!//
+
+{{Images/ConvertToQuads.png|Convert To Quads}}
+
+== Convert Blender Quads to SketchUp Quads ==
+
+//Added in Version 0.2.0//
+
+When a blender model with quads is exported to SketchUp via the DAE format the quads comes in as triangles with a hidden edge as separator. This function convert these quads into SketchUp Quads so they can be used by QuadTools.
+
+== Selection Tool ==
+
+Because the native selection tool is not aware of non-planar quads, a custom selection tool is provided. It will let you select quad faces as you would with normal faces. It also let you select the edges of quads that are hidden without having to turn on Hidden Geometry.
+
+{{Images/SelectionTool.png|Selection Tool}}
