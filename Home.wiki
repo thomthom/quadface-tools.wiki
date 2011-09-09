@@ -1,35 +1,36 @@
-== Welcome ==
+== QuadFace Tools for Google SketchUp ==
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+QuadFace Tools is a toolkit for creating and manipulating quads in SketchUp. The goal is to make it easier to create geometry in SketchUp with good topology.
 
-=== Wiki features ===
+* Overview
+** Quads and Topology
+** Quads in SketchUp
+** QuadFace Definition
+** Caveats
+** Compatible Tools
+** Further Reading
+* Download
 
-This wiki uses the [[http://www.wikicreole.org/|Creole]] syntax, and is fully compatible with the 1.0 specification.
+=== Features ===
 
-The wiki itself is actually a hg repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+* Grow/Shrink Selection
+* Select Rings
+* Select Loops
+* Select Region to Loop
+* Smooth / Unsmooth Quads
+* Connect Edges
+* Insert Loops
+* Remove Loops
+* Flip Edge
+* Triangulate Selected QuadFaces
+* Remove Triangulation
+* Make Planar
+* Convert connected mesh to QuadFaces
+* Convert Blender Quads to SketchUp Quads
+* Selection Tool
 
-Go ahead and try:
+=== Change Logs ===
 
-{{{
-$ hg clone http://bitbucket.org/thomthom/quadface-tools/wiki
-}}}
-
-Wiki pages are normal files, with the .wiki extension. You can edit them locally, as well as creating new ones.
-
-=== Syntax highlighting ===
-
-You can also highlight snippets of text, we use the excellent [[http://www.pygments.org/|Pygments]] library.
-
-Here's an example of some Python code:
-
-{{{
-#!python
-
-def wiki_rocks(text):
-	formatter = lambda t: "funky"+t
-	return formatter(text)
-}}}
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [[http://pygments.org/docs/lexers/|the vast library of Pygment lexers]], we accept the 'short name' or the 'mimetype' of anything in there.
-
-Have fun!
+* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.3.0|Version 0.3.0]]
+* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.2.0|Version 0.2.0]]
+* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.1.0|Version 0.1.0]]
