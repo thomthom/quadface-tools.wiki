@@ -1,6 +1,6 @@
-== Overview ==
+= Overview =
 
-=== Quads and Topology ===
+== Quads and Topology ==
 
 A big deal of organic modelling workflow spin around good topology of quads (faces with four vertices/edges). Quads allows for many very useful mesh operations, such as selection rings and loops. Quads are predictable which is why they are so useful.
 
@@ -8,52 +8,56 @@ Many applications let you work with non-planar quads. In SketchUp however, it is
 
 At the core of every 3d applications, everything consists of triangles - the only difference is how they expose the triangles to the user. However, there is no reason why SketchUp users can't work with non-planar quads - it's just that the tools need to be aware of them.
 
-=== Quads in SketchUp ===
+== Quads in SketchUp ==
 
 This toolset is an attempt to begin on such a suite of tools to let SketchUp users work with quads. My approach is conceptually simple: When two faces are separated with a soft edge (smooth only affects shading) then the two faces are treated as one Unit. Click one and you select both and the Entity Info window says you have selected a Surface. Based on that, here is how I define quads in SketchUp:
 
-=== QuadFace Definition ===
+== QuadFace Definition ==
 
 * Native quad face, face with four vertices.
 * Two triangles, joined by a soft edge bordered by non-soft edges.
 * Faces that makes up a QuadFace cannot have holes in them.
 
-=== Further development ===
+== Further development ==
 
 This is just the start of this suite. More will be added progressively. However, I do have some other projects that takes priority at the moment.
 
 Feel free to contribute to the project, but please contact me so I can make sure people are not working on the same thing.
 
-=== Caveats ===
+== Caveats ==
 
-==== Smooth & Soft ====
+=== Smooth & Soft ===
 
 Do not soft the bordering edges of triangulated quads. It is essential that they remain un-soft and that their shared edge is the only one being soft. If you do not want visible edges, hide them. (To ensure a smooth shading, smooth them. Smoothing has no effect on the definition of a quad.)
 //Beware of the different between Soft and Smooth edges!//
 
-==== Outlines ====
+=== Outlines ===
 
 When you have mesh with hidden & smooth edges instead of soft and smooth edges you will not be able to see an profile of the mesh if you enable Profile edge styles.
 
-=== Compatible Tools ===
+== Compatible Tools ==
 
 Tools that works well with QuadFaces:
 
-==== Sandbox Tools ====
+=== Sandbox Tools ===
 
 **Website:** [[http://sketchup.google.com/support/bin/answer.py?answer=38496|Sandbox Tools]]
+
+{{Images/SandboxTools.png|Sandbox Tools}}
 
 The From Skratch tool creates a QuadFace grid of pre-triangualted quads. Perfect start for a quad-mesh.
 
 The Flip Edge tool is also very useful with quads in order to fine tune the triangulation.
 
-==== Vertex Tools ====
+=== Vertex Tools ===
 
 **Website:** [[http://www.thomthom.net/software/vertex_tools/|Vertex Tools]]
 
+{{Images/VertexTools.png|Vertex Tools}}
+
 Vertex Tools automatically softens SketchUp's autofolded faces. So if you use it to manipulate a native quad it will ensure that it remains a quad even after it's been auto-folded into triangles. No need to pre-triangulate the quads.
 
-=== Further Reading ===
+== Further Reading ==
 
 A list of related links in regard to quads and topology. Please submit your own links.
 
