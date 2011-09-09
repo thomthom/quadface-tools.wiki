@@ -84,6 +84,12 @@ Removes the loops which each selected edge is part of.
 
 {{Images/RemoveLoops.png}}
 
+=== Flip Edge ===
+
+//Added in Version 0.3.0//
+
+Flips the internal triangulation in QuadFaces. This differs from Sandbox Tools in that it keeps QuadFaces intact and also preserve the UV mapping.
+
 === Triangulate Selected QuadFaces ===
 
 Ensures that all the selected quads are triangulated. Any native quads with soft bordering edges will result in edges that are not soft and instead hidden.
