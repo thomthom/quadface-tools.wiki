@@ -11,7 +11,7 @@ QuadFace Tools is a toolkit for creating and manipulating quads in SketchUp. The
 ** Further Reading
 * Download
 
-== Features ==
+== [[Features|Features]] ==
 
 * Grow/Shrink Selection
 * Select Rings
