@@ -3,12 +3,13 @@
 QuadFace Tools is a toolkit for creating and manipulating quads in SketchUp. The goal is to make it easier to create geometry in SketchUp with good topology.
 
 * [[Overview|Overview]]
-** Quads and Topology
-** Quads in SketchUp
-** QuadFace Definition
-** Caveats
-** Compatible Tools
-** Further Reading
+** [[Overview#!quads-and-topology|Quads and Topology]]
+** [[Overview#!quads-in-sketchup|Quads in SketchUp]]
+** [[Overview#!quadface-definition|QuadFace Definition]]
+** [[Overview#!further-development|Further Development]]
+** [[Overview#!caveats|Caveats]]
+** [[Overview#!compatible-tools|Compatible Tools]]
+** [[Overview#!further-reading|Further Reading]]
 * [[Download|Download]]
 
 == [[Features|Features]] ==
