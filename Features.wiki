@@ -108,7 +108,7 @@ Converts the selected planar quads into native quads with no triangulation.
 
 Projects all the selected faces to a best fit plane based on the selected faces. Ensures connected quads are not broken.
 
-=== Convert connected mesh to QuadFaces ===
+=== Convert Connected Mesh to QuadFaces ===
 
 //Added in Version 0.2.0//
 
