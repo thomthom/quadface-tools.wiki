@@ -32,6 +32,7 @@ QuadFace Tools is a toolkit for creating and manipulating quads in SketchUp. The
 
 == Change Logs ==
 
+* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.4.0|Version 0.4.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.3.0|Version 0.3.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.2.0|Version 0.2.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.1.0|Version 0.1.0]]
