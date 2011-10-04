@@ -7,7 +7,7 @@
 
 == Latest Version ==
 
-[[https://bitbucket.org/thomthom/quadface-tools/downloads/QuadFaceTools%20-%20(0.3.0).zip|{{Images/Download.png|Download Version 0.3.0}}]]\\//Version 0.3.0//
+[[https://bitbucket.org/thomthom/quadface-tools/downloads/QuadFaceTools%20-%20(0.4.0).zip|{{Images/Download.png|Download Version 0.4.0}}]]\\//Version 0.4.0//
 
 [[https://bitbucket.org/thomthom/quadface-tools/downloads|Older Versions]]
 
@@ -23,3 +23,4 @@
 *** {{Images/page_white_ruby.png}} gl.rb
 *** {{Images/page_white_ruby.png}} mesh_converter.rb
 *** {{Images/page_white_ruby.png}} tools.rb
+*** {{Images/page_white_ruby.png}} uv_mapping.rb
