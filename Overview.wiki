@@ -14,6 +14,18 @@ This toolset is an attempt to begin on such a suite of tools to let SketchUp use
 
 == QuadFace Definition ==
 
+=== Revision 2 ===
+
+//( QuadFace 0.4+ )//
+
+* Native quad face, face with four vertices.
+* Two triangles, joined by a soft + smooth + hidden edge. Border edges can have any property, just not all of them.
+* Faces that makes up a QuadFace cannot have holes in them.
+
+=== Revision 1 (Obsolete!) ===
+
+//( QuadFace 0.1 - 0.3 )//
+
 * Native quad face, face with four vertices.
 * Two triangles, joined by a soft edge bordered by non-soft edges.
 * Faces that makes up a QuadFace cannot have holes in them.
