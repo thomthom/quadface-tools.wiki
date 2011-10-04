@@ -38,6 +38,24 @@ Selected a bordering ring around the selected entities.
 
 {{Images/RegionToLoop.png|Region To Loop}}
 
+=== Select Quads from Edges ===
+
+//Added in Version 0.4.0//
+
+Selects quads where the current selection include at least two of the quad's edges.
+
+=== Select Bounding Edges ===
+
+//Added in Version 0.4.0//
+
+Selects the bounding edges of selected faces.
+
+=== Deselect Triangulation ===
+
+//Added in Version 0.4.0//
+
+Deselects all edges that acts is the divider of triangulated quads.
+
 === Smooth / Unsmooth Quads ===
 
 //Added in Version 0.2.0//
@@ -127,3 +145,21 @@ When a blender model with quads is exported to SketchUp via the DAE format the q
 Because the native selection tool is not aware of non-planar quads, a custom selection tool is provided. It will let you select quad faces as you would with normal faces. It also let you select the edges of quads that are hidden without having to turn on Hidden Geometry.
 
 {{Images/SelectionTool.png|Selection Tool}}
+
+=== UV Mapping Tool ===
+
+//Added in Version 0.4.0//
+
+[[http://www.youtube.com/watch?v=HdX517AryWs|YouTube Video]]
+
+=== UV Copy & Paste ===
+
+//Added in Version 0.4.0//
+
+[[http://www.youtube.com/watch?v=qQHsabwvErg|YouTube Video]]
+
+=== UV Unwrap ===
+
+//Added in Version 0.4.0//
+
+[[http://www.youtube.com/watch?v=hnW_yjkM_SY|YouTube Video]]
