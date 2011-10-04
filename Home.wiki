@@ -18,6 +18,9 @@ QuadFace Tools is a toolkit for creating and manipulating quads in SketchUp. The
 * [[Features#!select-rings|Select Rings]]
 * [[Features#!select-loops|Select Loops]]
 * [[Features#!select-region-to-loop|Select Region to Loop]]
+* [[Features#!select-quads-from-edges|Select Quads from Edges]]
+* [[Features#!select-bounding-edges|Select Bounding Edges]]
+* [[Features#!deselect-triangulation|Deselect Triangulation]]
 * [[Features#!smooth-unsmooth-quads|Smooth / Unsmooth Quads]]
 * [[Features#!connect-edges|Connect Edges]]
 * [[Features#!insert-loops|Insert Loops]]
@@ -28,7 +31,11 @@ QuadFace Tools is a toolkit for creating and manipulating quads in SketchUp. The
 * [[Features#!make-planar|Make Planar]]
 * [[Features#!convert-connected-mesh-to-quadfaces|Convert Connected Mesh to QuadFaces]]
 * [[Features#!convert-blender-quads-to-sketchup-quads|Convert Blender Quads to SketchUp Quads]]
+* [[Features#!convert-sandbox-quads-to-quadface-quads|Sandbox Quads to QuadFace Quads]]
 * [[Features#!selection-tool|Selection Tool]]
+* [[Features#!uv-mapping-tool|UV Mapping Tool]]
+* [[Features#!uv-copy-paste|UV Copy & Paste]]
+* [[Features#!uv-unwrap|UV Unwrap]]
 
 == Change Logs ==
 
