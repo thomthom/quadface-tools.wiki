@@ -134,7 +134,7 @@ Attempts to automatically convert the mesh into a set of quads. Select a native 
 
 {{Images/ConvertToQuads.png|Convert To Quads}}
 
-=== Sandbox Quads to QuadFace Quads ===
+=== Convert Sandbox Quads to QuadFace Quads ===
 
 //Added in Version 0.4.0//
 
