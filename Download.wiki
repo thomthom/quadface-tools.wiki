@@ -3,7 +3,7 @@
 == Requirements ==
 
 * SketchUp 6 or newer
-* [[http://forums.sketchucation.com/viewtopic.php?f=323&t=30503|TT_Lib2 2.5.4 or newer]]
+* [[http://forums.sketchucation.com/viewtopic.php?f=323&t=30503|TT_Lib2 2.6.0 or newer]]
 
 == Latest Version ==
 
