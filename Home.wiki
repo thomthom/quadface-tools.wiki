@@ -1,5 +1,7 @@
 = QuadFace Tools for Google SketchUp =
 
+//Version 0.5.0 - 13 October 2011//
+
 QuadFace Tools is a toolkit for creating and manipulating quads in SketchUp. The goal is to make it easier to create geometry in SketchUp with good topology.
 
 == Important Note! ==
