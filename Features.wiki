@@ -8,7 +8,7 @@
 
 //* Enable Context Menu from Tools > QuadFace Tools > Preferences//
 
-{{Images/Toolbar_v0_4_0.png}}
+{{Images/Toolbar_v0_5_0.png}}
 
 == Documentation ==
 
