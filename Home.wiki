@@ -34,6 +34,7 @@ Version 0.4.0 redefines what a QuadFace is. In order to use quad face meshes use
 * [[Features#!insert-loops|Insert Loops]]
 * [[Features#!remove-loops|Remove Loops]]
 * [[Features#!flip-edge|Flip Edge]]
+* [[Features#!flip-diagonals|Flip Diagonals]]
 * [[Features#!triangulate-selected-quadfaces|Triangulate Selected QuadFaces]]
 * [[Features#!remove-triangulation|Remove Triangulation]]
 * [[Features#!make-planar|Make Planar]]
