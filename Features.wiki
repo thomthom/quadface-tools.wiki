@@ -106,7 +106,13 @@ Removes the loops which each selected edge is part of.
 
 //Added in Version 0.3.0//
 
-Flips the internal triangulation in QuadFaces. This differs from Sandbox Tools in that it keeps QuadFaces intact and also preserve the UV mapping.
+Activates a tool for flipping the internal triangulation in Quads. This differs from Sandbox Tools in that it keeps Quads intact and also preserve the UV mapping.
+
+=== Flip Diagonals ===
+
+//Added in Version 0.5.0//
+
+Flips the internal triangulation of the selected Quads.
 
 === Triangulate Selected QuadFaces ===
 
