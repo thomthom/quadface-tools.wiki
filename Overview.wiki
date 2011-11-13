@@ -26,6 +26,8 @@ This toolset is an attempt to begin on such a suite of tools to let SketchUp use
 * Border edges can have any property, just not all of them.
 * Faces that makes up a QuadFace cannot have holes in them.
 
+{{Images/DiagonalR3.png}}
+
 This definition was designed like this because the Hidden property is modified by a model's pages. Each page remembers what entities are hidden or not. When you copy entities from one model to a new one the Hidden property will be lost when you activate any of the existing scenes. This caused problems with the R2 definition which relied on the Hidden property to define the diagonal.
 
 Cast Shadows is a property that is by default on by SketchUp for edges. A diagonal is always an edge that is not visible, it's set to **Soft** so that the two triangles it separate is treated as one and it's also set to **Smooth** so the shading blends across the quad. This means a diagonal will never be casting shadows and we can then use the **Cast Shadows** property, setting it to false, to mark the edge as a diagonal.
