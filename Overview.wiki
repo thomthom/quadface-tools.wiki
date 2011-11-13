@@ -14,7 +14,27 @@ This toolset is an attempt to begin on such a suite of tools to let SketchUp use
 
 == QuadFace Definition ==
 
-=== Revision 2 ===
+=== Revision 3 ===
+
+//( QuadFace 0.6+ )//
+
+* Native quad face, face with four vertices.
+* Two triangles, joined by an edge with the following properties:
+** Soft = true
+** Smooth = true
+** Cast Shadows = false
+* Border edges can have any property, just not all of them.
+* Faces that makes up a QuadFace cannot have holes in them.
+
+This definition was designed like this because the Hidden property is modified by a model's pages. Each page remembers what entities are hidden or not. When you copy entities from one model to a new one the Hidden property will be lost when you activate any of the existing scenes. This caused problems with the R2 definition which relied on the Hidden property to define the diagonal.
+
+Cast Shadows is a property that is by default on by SketchUp for edges. A diagonal is always an edge that is not visible, it's set to **Soft** so that the two triangles it separate is treated as one and it's also set to **Smooth** so the shading blends across the quad. This means a diagonal will never be casting shadows and we can then use the **Cast Shadows** property, setting it to false, to mark the edge as a diagonal.
+
+This means that bordering edges can be **Soft** and **Smooth** as long as they have **Cast Shadows** set to true. Outlines can then be used on quad face meshes without any artefacts which the R1 and R2 used because they relied on **Hidden**.
+
+----
+
+=== Revision 2 (Obsolete!) ===
 
 //( QuadFace 0.4+ )//
 
@@ -51,6 +71,10 @@ When you have mesh with hidden & smooth edges instead of soft and smooth edges y
 
 Tools that works well with QuadFaces:
 
+=== Curviloft ===
+
+http://forums.sketchucation.com/viewtopic.php?f=323&t=28586
+
 === Sandbox Tools ===
 
 **Website:** [[http://sketchup.google.com/support/bin/answer.py?answer=38496|Sandbox Tools]]
@@ -59,7 +83,7 @@ Tools that works well with QuadFaces:
 
 The From Skratch tool creates a QuadFace grid of pre-triangualted quads. Perfect start for a quad-mesh.
 
-The Flip Edge tool is also very useful with quads in order to fine tune the triangulation.
+Convert the Sandbox mesh to QuadFace quads by using //Tools > QuadFace Tools > Convert > Sandbox Quads to QuadFace Quads//
 
 === Vertex Tools ===
 
@@ -68,6 +92,10 @@ The Flip Edge tool is also very useful with quads in order to fine tune the tria
 {{Images/VertexTools.png|Vertex Tools}}
 
 Vertex Tools automatically softens SketchUp's autofolded faces. So if you use it to manipulate a native quad it will ensure that it remains a quad even after it's been auto-folded into triangles. No need to pre-triangulate the quads.
+
+As of 0.4 - when the definition of a quad changed - one need to convert the mesh afterwards by using: //Tools > QuadFace Tools > Convert > Sandbox Quads to QuadFace Quads//
+
+Future versions of Vertex Tools will preserve QuadFace quads without any post-converting.
 
 == Further Reading ==
 
