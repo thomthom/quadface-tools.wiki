@@ -62,7 +62,12 @@ For more information, see: [[Overview#!quadface-definition|QuadFace Definition]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.2.0|Version 0.2.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.1.0|Version 0.1.0]]
 
+== Known Issues ==
+
+* [[https://bitbucket.org/thomthom/quadface-tools/issues?kind=bug&status=open&status=new|Known Bugs]]
+
 
 ----
+
 
 [[http://www.thomthom.net/software/sketchup/cookieware/|{{Images/Cookieware.png|CookieWare}}]]
