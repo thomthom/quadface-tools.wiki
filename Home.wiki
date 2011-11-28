@@ -54,6 +54,7 @@ For more information, see: [[Overview#!quadface-definition|QuadFace Definition]]
 
 == Change Logs ==
 
+* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.7.0|Version 0.7.0]] //(Under Development)//
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.6.0|Version 0.6.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.5.0|Version 0.5.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.4.1|Version 0.4.1]]
