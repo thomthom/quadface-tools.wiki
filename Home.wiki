@@ -1,6 +1,6 @@
 = QuadFace Tools for Google SketchUp =
 
-//Version 0.6.0 - 13 November 2011//
+//Version 0.7.0 - 08 February 2012//
 
 QuadFace Tools is a toolkit for creating and manipulating quads in SketchUp. The goal is to make it easier to create geometry in SketchUp with good topology.
 
@@ -28,10 +28,12 @@ For more information, see: [[Overview#!quadface-definition|QuadFace Definition]]
 
 == [[Features|Features]] ==
 
+* [[Features#!selection-tool|Selection Tool]]
 * [[Features#!grow-shrink-selection|Grow/Shrink Selection]]
 * [[Features#!select-rings|Select Rings]]
 * [[Features#!select-loops|Select Loops]]
 * [[Features#!select-region-to-loop|Select Region to Loop]]
+* [[Features#!select-loop-to-region|Select Loop to Region]]
 * [[Features#!select-quads-from-edges|Select Quads from Edges]]
 * [[Features#!select-bounding-edges|Select Bounding Edges]]
 * [[Features#!deselect-triangulation|Deselect Triangulation]]
@@ -39,22 +41,25 @@ For more information, see: [[Overview#!quadface-definition|QuadFace Definition]]
 * [[Features#!connect-edges|Connect Edges]]
 * [[Features#!insert-loops|Insert Loops]]
 * [[Features#!remove-loops|Remove Loops]]
+* [[Features#!build-corners|Build Corners]]
+* [[Features#!build-ends|Build Ends]]
 * [[Features#!flip-edge|Flip Edge]]
 * [[Features#!flip-diagonals|Flip Diagonals]]
 * [[Features#!triangulate-selected-quadfaces|Triangulate Selected QuadFaces]]
 * [[Features#!remove-triangulation|Remove Triangulation]]
 * [[Features#!make-planar|Make Planar]]
 * [[Features#!convert-connected-mesh-to-quadfaces|Convert Connected Mesh to QuadFaces]]
-* [[Features#!convert-blender-quads-to-sketchup-quads|Convert Blender Quads to SketchUp Quads]]
+* [[Features#!convert-wireframe-to-quads|Convert Wireframe to Quads]]
+* [[Features#!convert-blender-quads-to-quadface-quads|Convert Blender Quads to SketchUp Quads]]
 * [[Features#!convert-sandbox-quads-to-quadface-quads|Sandbox Quads to QuadFace Quads]]
-* [[Features#!selection-tool|Selection Tool]]
 * [[Features#!uv-mapping-tool|UV Mapping Tool]]
 * [[Features#!uv-copy-paste|UV Copy & Paste]]
 * [[Features#!uv-unwrap|UV Unwrap]]
 
 == Change Logs ==
 
-* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.7.0|Version 0.7.0]] //(Under Development)//
+* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.8.0|Version 0.8.0]] //(Under Development)//
+* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.7.0|Version 0.7.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.6.0|Version 0.6.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.5.0|Version 0.5.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.4.1|Version 0.4.1]]
