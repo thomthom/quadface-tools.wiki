@@ -8,9 +8,24 @@
 
 //* Enable Context Menu from Tools > QuadFace Tools > Preferences//
 
-{{Images/Toolbar_v0_5_0.png}}
+{{Images/Toolbar_v0_7_0.png}}
 
 == Documentation ==
+
+
+=== Select Tool ===
+
+A custom select tool let you perform several selections specially for quads.
+
+==== Highlight Poles ====
+
+//Added in Version 0.7.0//
+
+You can toggle pole highlight overlay to see where your N and E poles are.
+
+//Context Menu > Poles > Highlight Poles//
+
+{{Images/Poles.png|Highlight Poles}}
 
 === Grow / Shrink Selection ===
 
@@ -37,6 +52,14 @@ Select Loops. Use the Plus and Minus buttons to increment or decrement the selec
 Selected a bordering ring around the selected entities.
 
 {{Images/RegionToLoop.png|Region To Loop}}
+
+=== Select Loop to Region ===
+
+//Added in Version 0.7.0//
+
+Selects a region from a loop of edges. The region filled is the one where there is a marker edge.
+
+{{Images/LoopToRegion.png|Loop To Region}}
 
 === Select Quads from Edges ===
 
@@ -80,8 +103,6 @@ Creates new edges between pairs of selected edges.
 
 Click on an inputbox in the HUD (Heads Up Display) to control which parameter you can adjust by using the VCB.
 
-//Currently it is not possible to move the HUD//
-
 Apply by using the HUD, context menu or press Return to commit the current preview.
 
 {{Images/ConnectEdges.png}}
@@ -101,6 +122,22 @@ Insert loops based on the rings from the selected edges.
 Removes the loops which each selected edge is part of.
 
 {{Images/RemoveLoops.png}}
+
+=== Build Corners ===
+
+//Added in Version 0.7.0//
+
+Builds a corner out of quads based on the selected edges. The selected edges must separate a pentagon and triangle.
+
+{{Images/BuildCorners.png}}
+
+=== Build Ends ===
+
+//Added in Version 0.7.0//
+
+Builds en ending out of quads based on selected edges. The selected edges must connect to the end of two parallel loops.
+
+{{Images/BuildEnds.png}}
 
 === Flip Edge ===
 
@@ -139,6 +176,22 @@ Projects all the selected faces to a best fit plane based on the selected faces.
 Attempts to automatically convert the mesh into a set of quads. Select a native quad or two triangles making up a quad as the origin. //This operation may be slow!//
 
 {{Images/ConvertToQuads.png|Convert To Quads}}
+
+=== Convert Wireframe to Quads ===
+
+//Added in Version 0.7.0//
+
+From a wireframe network where the edges form quadratic nodes a mesh of quads are generated. 
+
+The edges between each junction can consist of multiple edges. After activating the tool one can specify the angle tolerance for when a set of edges are treated as one segment.
+
+{{Images/WireframeToQuads.png|Wireframe to Quads}}
+
+=== Convert Blender Quads to QuadFace Quads ===
+
+//Added in Version 0.2.0//
+
+Blender quads imported into SketchUp needs to be converted in order to be workable with QuadFace Tools.
 
 === Convert Sandbox Quads to QuadFace Quads ===
 
