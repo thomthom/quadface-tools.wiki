@@ -7,7 +7,15 @@
 
 == Latest Version ==
 
-[[https://bitbucket.org/thomthom/quadface-tools/downloads/QuadFaceTools%20-%20(0.6.0).zip|{{Images/Download.png|Download Version 0.6.0}}]]\\//Version 0.6.0//
+[[https://bitbucket.org/thomthom/quadface-tools/downloads/QuadFaceTools%20-%20(0.7.0).rbz|{{Images/Download.png|Download Version 0.7.0}}]]\\//Version 0.7.0//
+
+**Note!** QuadFace Tools is now distributed in a .RBZ package. You need SketchUp 8 **M2** to install this directly.
+
+Users of older SketchUp versions need to rename the .RBZ file to .ZIP and install manually.
+
+[[http://www.thomthom.net/thoughts/2012/01/installing-plugins-for-google-sketchup/|Installation Help]]
+
+== Archived Versions ==
 
 [[https://bitbucket.org/thomthom/quadface-tools/downloads|Older Versions]]
 
