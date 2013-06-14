@@ -1,7 +1,5 @@
 = QuadFace Tools for Google SketchUp =
 
-//Version 0.7.0 - 08 February 2012//
-
 QuadFace Tools is a toolkit for creating and manipulating quads in SketchUp. The goal is to make it easier to create geometry in SketchUp with good topology.
 
 == Important Note! ==
@@ -58,7 +56,7 @@ For more information, see: [[Overview#!quadface-definition|QuadFace Definition]]
 
 == Change Logs ==
 
-* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.8.0|Version 0.8.0]] //(Under Development)//
+* [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.8.0|Version 0.8.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.7.0|Version 0.7.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.6.0|Version 0.6.0]]
 * [[https://bitbucket.org/thomthom/quadface-tools/issues?status=resolved&version=0.5.0|Version 0.5.0]]
