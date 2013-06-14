@@ -1,15 +1,10 @@
 = Download =
 
-== Requirements ==
-
-* SketchUp 6 or newer //( At least SketchUp 8 recommended. )//
-* [[http://forums.sketchucation.com/viewtopic.php?f=323&t=30503|TT_Lib2 2.6.0 or newer]]
-
 == Latest Version ==
 
-[[https://bitbucket.org/thomthom/quadface-tools/downloads/QuadFaceTools%20-%20(0.7.0).rbz|{{Images/Download.png|Download Version 0.7.0}}]]\\//Version 0.7.0//
+[[http://extensions.sketchup.com/en/content/quadface-tools|{{Images/Download.png|Download Version 0.7.0}}]]
 
-**Note!** QuadFace Tools is now distributed in a .RBZ package. You need SketchUp 8 **M2** to install this directly.
+**Note!** QuadFace Tools is now distributed in a .RBZ package via the Extension Warehouse. You need SketchUp 8 **M2** of newer to install RBZ packages.
 
 Users of older SketchUp versions need to rename the .RBZ file to .ZIP and install manually.
 
