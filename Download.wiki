@@ -2,7 +2,7 @@
 
 == Latest Version ==
 
-[[http://extensions.sketchup.com/en/content/quadface-tools|{{Images/Download.png|Download Version 0.7.0}}]]
+[[http://extensions.sketchup.com/en/content/quadface-tools|{{Images/Download.png|Download Latest Version}}]]
 
 **Note!** QuadFace Tools is now distributed in a .RBZ package via the Extension Warehouse. You need SketchUp 8 **M2** of newer to install RBZ packages.
 
