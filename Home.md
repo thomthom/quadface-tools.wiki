@@ -12,7 +12,7 @@ _Tools > QuadFace Tools > Convert > Sandbox Quads to QuadFace Quads_
 
 For more information, see: [QuadFace Definition](Overview#quadface-definition)
 
-## Overview
+## [Overview](Overview)
 
 * [Overview](Overview)
   * [Quads and Topology](Overview#quads-and-topology)
